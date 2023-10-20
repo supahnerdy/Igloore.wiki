@@ -61,10 +61,8 @@ Guide a charming penguin through a captivating platformer, lost in a dreamworld 
 
 
 # Game Objectives
-In each level, the goal is to reach the purple igloo, which may be located anywhere on the map.
-
-However, the player MUST obtain the hidden snowflake before passing through the purple igloo.
-
+In each level, the goal is to reach the purple igloo, which may be located anywhere on the map.\
+However, the player MUST obtain the hidden snowflake before passing through the purple igloo.\
 If the player dies or falls off the world with the snowflake, they will have to obtain it again.
 
 # Game Synopsis
