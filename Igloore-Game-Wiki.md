@@ -1,5 +1,7 @@
 # Igloore 
 
+(CSG-3023 Game Design Challenge: Puzzle Game)
+
 Welcome to the wiki for _Igloore_, the puzzle adventure game centering around a humble fisherman penguin trapped in a dreamlike world and his journey back home.
 
 Tulsano Wibisono - Game Designer
@@ -33,14 +35,20 @@ Wiki v0.1
 * Rating: E
 * Target Market: Ages 8+, casual gamers
 ### High Concept
-(todo)
+**Game Vision**\
+_Igloore_ is a lore-driven adventure puzzle game which tells the story of a humble penguin lost in a dreamworld hoping to get back home. Your choices can affect the story, levels, and even characters. Before releasing the storyline, our early development will focus on unique platformer mechanics, letting the gameplay be driven by your creativity.
+
+
+**X-Statement**\
+Guide a charming penguin through a captivating platformer, lost in a dreamworld of purple igloos where your choices transform the story, levels, and playable characters. You are the storyteller.
 
 
 # Game Features
 ### Unique Selling Point
-(todo)
+* Puzzle platformer that is story-driven based on player choices
 ### Other Key Features
-(todo)
+* Unique levels allow for creativity of how to finish each one
+* Different playable characters each with special traits
 
 
 # Platform Requirements
