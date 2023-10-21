@@ -1,4 +1,5 @@
 # Igloore 
+![](https://img.itch.zone/aW1nLzEzNzQ5NjA5LnBuZw==/315x250%23c/nSWggU.png)
 
 (CSG-3023 Game Design Challenge: Puzzle Game)
 
